@@ -23,11 +23,11 @@
 # Fallbacks if not passed from rpmbuild (local builds, etc.)
 %{!?gcount:%global gcount 0}
 
-%global prerel pre_%{gcount}
+%global prerel dev_%{gcount}
 
 Name:           freecad
 Epoch:          1
-Version:        1.2.0~%{prerel}
+Version:        27.1.0~%{prerel}
 Release:        1%{?dist}
 
 Summary:        A general purpose 3D CAD modeler
